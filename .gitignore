@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Data (raw/processed data usually shouldn't be committed for large projects —
+# comment these out if your team wants the CSVs tracked in Git)
+# data/raw/*.csv
+# data/processed/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
