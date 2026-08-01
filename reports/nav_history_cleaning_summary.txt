@@ -1,0 +1,7 @@
+nav_history cleaning summary
+  raw rows read:            26820
+  unparseable dates dropped: 0
+  invalid NAV (<=0) dropped: 54
+  duplicate (fund,date) rows dropped: 12
+  calendar gaps forward-filled (holidays/weekends): 11823
+  final rows (daily, per fund, gap-filled): 38323

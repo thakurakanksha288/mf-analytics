@@ -1,0 +1,8 @@
+investor_transactions cleaning summary
+  raw rows read:              6030
+  unparseable dates dropped:   0
+  unmapped transaction_type dropped: 0
+  invalid amount (<=0) dropped: 57
+  invalid/blank KYC status recoded to 'Unknown': 2039
+  duplicate transaction_id dropped: 0
+  final rows: 5943

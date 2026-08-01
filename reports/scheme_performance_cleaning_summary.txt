@@ -1,0 +1,10 @@
+scheme_performance cleaning summary
+  raw rows read: 35
+  junk rows dropped (all return/expense fields non-numeric): 0
+  non-numeric values coerced to NaN in return_1y: 0
+  non-numeric values coerced to NaN in return_3y: 1
+  non-numeric values coerced to NaN in return_5y: 0
+  non-numeric expense_ratio values coerced to NaN: 1
+  rows flagged as return anomalies: 0
+  rows with expense_ratio outside 0.1%-2.5% band (flagged): 4
+  final rows: 35
