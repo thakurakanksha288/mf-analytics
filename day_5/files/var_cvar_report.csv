@@ -1,0 +1,36 @@
+amfi_code,scheme_name,category,risk_grade,VaR_95_daily_pct,CVaR_95_daily_pct
+112082,DSP Conservative Hybrid Fund Direct Growth,Hybrid,Moderately High,-1.284,-1.654
+130014,HDFC Large Cap Fund Regular Growth,Equity,Very High,-1.252,-1.567
+143034,Kotak Short Duration Fund Regular Growth,Debt,Low,-1.237,-1.589
+127016,DSP Liquid Fund Regular Growth,Debt,Moderate,-1.232,-1.554
+145652,Nippon India Liquid Fund Regular Growth,Debt,High,-1.22,-1.6
+105154,HDFC Aggressive Hybrid Fund Direct Growth,Hybrid,Very High,-1.219,-1.594
+131576,Axis Flexi Cap Fund Regular Growth,Equity,Moderately High,-1.218,-1.576
+151490,ICICI Prudential Short Duration Fund Regular Growth,Debt,High,-1.209,-1.593
+155595,Aditya Birla Sun Life Mid Cap Fund Regular Growth,Equity,High,-1.206,-1.551
+158514,Aditya Birla Sun Life Flexi Cap Fund Direct Growth,Equity,High,-1.192,-1.51
+146886,UTI Gilt Fund Regular Growth,Debt,Low to Moderate,-1.183,-1.626
+141823,UTI Mid Cap Fund Direct Growth,Equity,Moderately High,-1.183,-1.513
+144128,Kotak Large Cap Fund Direct Growth,Equity,Moderately High,-1.17,-1.571
+105352,Nippon India Short Duration Fund Regular Growth,Debt,Low to Moderate,-1.167,-1.651
+146411,Nippon India Balanced Advantage Fund Direct Growth,Hybrid,Very High,-1.157,-1.522
+133274,Axis Short Duration Fund Regular Growth,Debt,Very High,-1.156,-1.628
+132722,ICICI Prudential Balanced Advantage Fund Direct Growth,Hybrid,Moderate,-1.15,-1.424
+105648,HDFC Balanced Advantage Fund Regular Growth,Hybrid,Low,-1.149,-1.501
+125967,Aditya Birla Sun Life Large Cap Fund Direct Growth,Equity,Low,-1.144,-1.508
+130784,SBI Small Cap Fund Direct Growth,Equity,Low to Moderate,-1.135,-1.497
+124141,Nippon India Short Duration Fund Regular Growth,Debt,Moderate,-1.134,-1.536
+126602,DSP Flexi Cap Fund Direct Growth,Equity,Low,-1.134,-1.549
+113633,Franklin Templeton Flexi Cap Fund Regular Growth,Equity,Moderate,-1.133,-1.511
+107684,Nippon India Mid Cap Fund Direct Growth,Equity,High,-1.131,-1.478
+127025,Kotak Conservative Hybrid Fund Direct Growth,Hybrid,High,-1.131,-1.506
+122243,Aditya Birla Sun Life Mid Cap Fund Direct Growth,Equity,Moderate,-1.123,-1.47
+138626,SBI Conservative Hybrid Fund Direct Growth,Hybrid,High,-1.12,-1.544
+150371,Franklin Templeton Balanced Advantage Fund Direct Growth,Hybrid,Moderately High,-1.119,-1.44
+126319,Franklin Templeton Corporate Bond Fund Regular Growth,Debt,Moderate,-1.108,-1.452
+149359,Axis Conservative Hybrid Fund Regular Growth,Hybrid,Very High,-1.106,-1.517
+110950,DSP Aggressive Hybrid Fund Regular Growth,Hybrid,Low to Moderate,-1.102,-1.445
+153273,HDFC Liquid Fund Direct Growth,Debt,Low,-1.091,-1.596
+139253,DSP Aggressive Hybrid Fund Regular Growth,Hybrid,Very High,-1.06,-1.377
+105527,DSP Aggressive Hybrid Fund Direct Growth,Hybrid,Low,-1.056,-1.401
+147148,Nippon India Short Duration Fund Direct Growth,Debt,Very High,-1.055,-1.505
